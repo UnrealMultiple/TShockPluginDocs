@@ -1,24 +1,16 @@
-import type { NavbarOptions } from '@vuepress/theme-default'
-import { VERSION } from '../meta.js'
-import fs from 'fs';
-import path from 'path';
-const guideDirectory = path.join(__dirname, '..', '..', '..','zh', 'guide');
-const plugindevDirectory = path.join(__dirname, '..', '..', '..','zh', 'plugin-dev');
-const tshockDirectory = path.join(__dirname, '..', '..', '..', 'zh', 'tshock');
+import type { DefaultTheme } from '@vuepress/theme-default'
 
-export const navbarZh: NavbarOptions = [
+export const navbarZh: DefaultTheme.NavItem[] = [
   {
     text: '插件文档',
-    link: '/zh/guide/get-start.html'
+    link: '/zh/guide/get-start.html',
   },
   {
     text: 'TShock教程',
-    link: '/zh/tshock/get-start.html'
+    link: '/zh/tshock/get-start.html',
   },
   {
     text: 'TShock Wiki镜像',
-    link: '/zh/tshock-wiki/get-start.html'
+    link: '/zh/tshock-wiki/get-start.html',
   },
-];
-
-
+]

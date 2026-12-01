@@ -1,4 +1,4 @@
-# 定义根目录路径
+﻿# 定义根目录路径
 $rootDir = "docs"  # 替换为你的根目录路径
 
 # 递归遍历所有 Markdown 文件
@@ -53,7 +53,7 @@ Get-ChildItem -Path $rootDir -Recurse -Filter *.md | ForEach-Object {
             Write-Host "图片下载成功: $imageUrl -> $localImagePath"
 
             # 替换 Markdown 中的图片链接为本地相对路径
-            $relativeImagePath = "img/$imageFileName"
+            $relativeImagePath = "./img/$imageFileName"
             $mdContent = $mdContent.Replace($match.Groups[1].Value, $relativeImagePath)
         } catch {
             Write-Host "图片下载失败: $imageUrl"

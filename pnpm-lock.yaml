@@ -15,8 +15,8 @@ importers:
         specifier: 2.0.0-rc.22
         version: 2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2)
       '@vuepress/plugin-docsearch':
-        specifier: 2.0.0-rc.105
-        version: 2.0.0-rc.105(@algolia/client-search@5.65.0)(search-insights@2.17.3)(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))
+        specifier: 2.0.0-rc.142
+        version: 2.0.0-rc.142(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))
       '@vuepress/plugin-google-analytics':
         specifier: 2.0.0-rc.98
         version: 2.0.0-rc.98(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))
@@ -125,82 +125,6 @@ importers:
         version: 2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2))
 
 packages:
-
-  '@algolia/abtesting@1.31.0':
-    resolution: {integrity: sha512-6ii6y4Anj91i/O9RqHndwgAXzE7XPn9VJt7JhW5fM0u3DSKFzP8vX02GR5m41BIojGmItF3w9kDbqorLPl5gwQ==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/autocomplete-core@1.17.9':
-    resolution: {integrity: sha512-O7BxrpLDPJWWHv/DLA9DRFWs+iY1uOJZkqUwjS5HSZAGcl0hIVCQ97LTLewiZmZ402JYUrun+8NqFP+hCknlbQ==}
-
-  '@algolia/autocomplete-plugin-algolia-insights@1.17.9':
-    resolution: {integrity: sha512-u1fEHkCbWF92DBeB/KHeMacsjsoI0wFhjZtlCq2ddZbAehshbZST6Hs0Avkc0s+4UyBGbMDnSuXHLuvRWK5iDQ==}
-    peerDependencies:
-      search-insights: '>= 1 < 3'
-
-  '@algolia/autocomplete-preset-algolia@1.17.9':
-    resolution: {integrity: sha512-Na1OuceSJeg8j7ZWn5ssMu/Ax3amtOwk76u4h5J4eK2Nx2KB5qt0Z4cOapCsxot9VcEN11ADV5aUSlQF4RhGjQ==}
-    peerDependencies:
-      '@algolia/client-search': '>= 4.9.1 < 6'
-      algoliasearch: '>= 4.9.1 < 6'
-
-  '@algolia/autocomplete-shared@1.17.9':
-    resolution: {integrity: sha512-iDf05JDQ7I0b7JEA/9IektxN/80a2MZ1ToohfmNS3rfeuQnIKI3IJlIafD0xu4StbtQTghx9T3Maa97ytkXenQ==}
-    peerDependencies:
-      '@algolia/client-search': '>= 4.9.1 < 6'
-      algoliasearch: '>= 4.9.1 < 6'
-
-  '@algolia/client-abtesting@5.65.0':
-    resolution: {integrity: sha512-oucECT3zn6/dg8IaUlB/VtLemCC5WEYQSe1c8epFu2CCXluAaDOXop0tHTCVzA11UReSy2/HST4+0ImW4KjNMA==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/client-analytics@5.65.0':
-    resolution: {integrity: sha512-xtCoO8qPX0vEjHLtvHBX5H/eGemWi4pd25nHvxyvE0lJW6UAXsMulTmYR6LQDRe11P7TehYNRxQyNGRfsl9sUw==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/client-common@5.65.0':
-    resolution: {integrity: sha512-HKsPz1ez+iCQPvCnp/LAc6tvHDOZbgYqmEBBIzT/ypqcVxuSiVjefS49dtdUCIBLFQx82G952YwuQRer3FkT8g==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/client-insights@5.65.0':
-    resolution: {integrity: sha512-sK60DDwXgMBxSmwouWtO+7+kiZBLeR3p7HYpua19GvD5SjhUaT//NhV2zBYv+nEyMAWkZz2WwnJP1hrh2Byzfg==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/client-personalization@5.65.0':
-    resolution: {integrity: sha512-AFNZWZ8sxNIXJX24se0zQQIGtdlv1NzLDL8VBd7UG4MWyxVdG01ltekAliZhuoauUaKpCEMR+ZnMlFSbEYnvJA==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/client-query-suggestions@5.65.0':
-    resolution: {integrity: sha512-szXK38E7vTF5cI7BtgK1wSQVHuZ9o2ZF0AwEDAcHVr92m+g1Gwk7QkpbtV4pat6k5Ea8iTZNi6xk91se7tD+Ew==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/client-search@5.65.0':
-    resolution: {integrity: sha512-ve+54en+XDMy7pwpdsN70aeMBwKvVyglJPYTuWnhN8RTvskxRPwPMllBiFSApP+QKzzHAuFZGRujzGO+mAhzXQ==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/ingestion@1.65.0':
-    resolution: {integrity: sha512-exDdxCEGZHyMH/dOEkJZVx8KVvU7MITUl9CNcyYI4cqfgDo37b8Xzcvcsp3k/aHcZxTwwtroIZgp45VlEBMzKQ==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/monitoring@1.65.0':
-    resolution: {integrity: sha512-kDxmwvY7sHf/xNP9ztXJ3UdQLDW+24zh0lDS5ZQOUxA0xOknt0ayYI3rS4RHKqWzUDl284WBCRreMhbpY387Wg==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/recommend@5.65.0':
-    resolution: {integrity: sha512-AOjncjDyAl82z9Hb7+4moiNH/222YpX/X1OU5ShsXVX4gVxFZFK9ro+d+ArxmiAsRhPyH0xc+P8CHZGgs2S11w==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/requester-browser-xhr@5.65.0':
-    resolution: {integrity: sha512-57OdxaUZ3GS/NbdMIkDB93qy019zz2sZ+Awet+zNe9wo5/b/tObR9Seq/hsieFHYLxpjvpPF4pmctr9l3mAQJg==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/requester-fetch@5.65.0':
-    resolution: {integrity: sha512-x5jvVRt44N25elrCBDTFG8+iM0/pFxE9Z/sjg1eCeSjXb1SwhLhkqTVpG+yqkPoDOFRjD02S0WtmeQkiGX/LQw==}
-    engines: {node: '>= 14.0.0'}
-
-  '@algolia/requester-node-http@5.65.0':
-    resolution: {integrity: sha512-+3RUs4gm83CAuBmQZO3oSSc6dCywiOpb83W7NTKW+Ex6dIAfHp/XtUFMmsPU33OsT+2sZ/SpCNQwvDAOdPBprw==}
-    engines: {node: '>= 14.0.0'}
 
   '@antfu/install-pkg@2.1.0':
     resolution: {integrity: sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw==}
@@ -844,28 +768,11 @@ packages:
     resolution: {integrity: sha512-mHyyEL0eIEqJ6+aF24+AdZRo4bu4W5GdUiCiCx5X7kfDY51ye8GQJ264uOINObrRSKxtSRCOWPpl9hbOy4UzxQ==}
     engines: {node: '>=22'}
 
-  '@docsearch/css@3.9.0':
-    resolution: {integrity: sha512-cQbnVbq0rrBwNAKegIac/t6a8nWoUAn8frnkLFW6YARaRmAQr5/Eoe6Ln2fqkUCZ40KpdrKbpSAmgrkviOxuWA==}
+  '@docsearch/css@5.2.0':
+    resolution: {integrity: sha512-KqJjLYMniiiKgZFdK+f7LTy3ZTL5r13buvxagNjDnYVGfa0NR+bb9BnjZq3FTl3VvsmkeW3aSr9AGIZsiQXY/A==}
 
-  '@docsearch/js@3.9.0':
-    resolution: {integrity: sha512-4bKHcye6EkLgRE8ze0vcdshmEqxeiJM77M0JXjef7lrYZfSlMunrDOCqyLjiZyo1+c0BhUqA2QpFartIjuHIjw==}
-
-  '@docsearch/react@3.9.0':
-    resolution: {integrity: sha512-mb5FOZYZIkRQ6s/NWnM98k879vu5pscWqTLubLFBO87igYYT4VzVazh4h5o/zCvTIZgEt3PvsCOMOswOUo9yHQ==}
-    peerDependencies:
-      '@types/react': '>= 16.8.0 < 20.0.0'
-      react: '>= 16.8.0 < 20.0.0'
-      react-dom: '>= 16.8.0 < 20.0.0'
-      search-insights: '>= 1 < 3'
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-      react:
-        optional: true
-      react-dom:
-        optional: true
-      search-insights:
-        optional: true
+  '@docsearch/js@5.2.0':
+    resolution: {integrity: sha512-5gIXOpG72MIptdCL40xPRDElWKzIM/gZpCLXN115cOOCWFbUUv+AkXhPPVZv5uRuIqIXygrT2ZpUgSxsD2xifA==}
 
   '@esbuild/aix-ppc64@0.25.12':
     resolution: {integrity: sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==}
@@ -2596,10 +2503,10 @@ packages:
     peerDependencies:
       vuepress: 2.0.0-rc.24
 
-  '@vuepress/plugin-docsearch@2.0.0-rc.105':
-    resolution: {integrity: sha512-kHlXFik+wU6XQfG2H49YzoNI1yEyxUB5hj9PT9A1D7g89rWrTgAyCxPbKKiiFgOKoE2vuxz3dFUX0s3RpZOiRg==}
+  '@vuepress/plugin-docsearch@2.0.0-rc.142':
+    resolution: {integrity: sha512-uNjPgB1Hh17avcSiG2P7XIKcq8PJ/ohrylxanai7aPMF2xpg2enFC5ZLko80U/N1847CZbo73HiXGohrvJxUVQ==}
     peerDependencies:
-      vuepress: 2.0.0-rc.23
+      vuepress: 2.0.0-rc.33
 
   '@vuepress/plugin-git@2.0.0-rc.112':
     resolution: {integrity: sha512-OKnw1wSgJuKFE6z2aFoqg+ldjUSRuTahzW8DVC9jOy32Uss0LDo0zXiL4UCk+XAkJXfERUOc2pXYOMs5seGDmQ==}
@@ -2960,10 +2867,6 @@ packages:
 
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
-
-  algoliasearch@5.65.0:
-    resolution: {integrity: sha512-W6pp+0u2lJ6/4XeGGmtjLgHBxd+pKEGW0IcAyhBlk42y+nZLdsPM0w80R83zt6FZCdPLIjdTVxBn24E727wM+Q==}
-    engines: {node: '>= 14.0.0'}
 
   alien-signals@0.2.2:
     resolution: {integrity: sha512-cZIRkbERILsBOXTQmMrxc9hgpxglstn69zm+F1ARf4aPAzdAFYd6sBq87ErO0Fj3DV94tglcyHG5kQz9nDC/8A==}
@@ -4956,7 +4859,7 @@ packages:
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@5.0.0:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
@@ -7135,14 +7038,6 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  preact@10.29.8:
-    resolution: {integrity: sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q==}
-    peerDependencies:
-      preact-render-to-string: '>=5'
-    peerDependenciesMeta:
-      preact-render-to-string:
-        optional: true
-
   prelude-ls@1.2.1:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
@@ -7683,9 +7578,6 @@ packages:
       webpack:
         optional: true
 
-  search-insights@2.17.3:
-    resolution: {integrity: sha512-RQPdCYTa8A68uM2jwxoY842xDhvx3E5LFL1LxvxCNMev4o5mLuokczhzjAgGwUZBAmOKZknArSxLKmXtIi2AxQ==}
-
   section-matter@1.0.0:
     resolution: {integrity: sha512-vfD3pmTzGpufjScBh50YHKzEu2lxBWhVEHsNGoEXmCmn2hKGfeNLYMzCJpe8cD7gqX7TJluOVpBkAequ6dgMmA==}
     engines: {node: '>=4'}
@@ -8202,9 +8094,6 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4'
 
-  ts-debounce@4.0.0:
-    resolution: {integrity: sha512-+1iDGY6NmOGidq7i7xZGA4cm8DAa6fqdYcvO5Z6yBevH++Bdo9Qt/mN0TzHUgcCcKv1gmh9+W5dHqz8pMWbCbg==}
-
   tsconfig-vuepress@7.0.0:
     resolution: {integrity: sha512-P3EoKacv1UWp5X30/huXjxUinnj8rl4FcTS29nW4TANflkvoh7JDDiXp2c/Tmcy7Ex4N+3exjr/BjPn7Jadnew==}
 
@@ -8453,7 +8342,7 @@ packages:
 
   uuid@3.4.0:
     resolution: {integrity: sha512-HjSDRw6gZE5JMggctHBcjVak08+KEVhSIiDzFnT9S9aegmp85S/bReBVTb4QTFaRNptJ9kuYaNhnbNEOkbKb/A==}
-    deprecated: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@8.3.2:
@@ -8897,118 +8786,6 @@ packages:
     resolution: {integrity: sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A==}
 
 snapshots:
-
-  '@algolia/abtesting@1.31.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/autocomplete-core@1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)(search-insights@2.17.3)':
-    dependencies:
-      '@algolia/autocomplete-plugin-algolia-insights': 1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)(search-insights@2.17.3)
-      '@algolia/autocomplete-shared': 1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)
-    transitivePeerDependencies:
-      - '@algolia/client-search'
-      - algoliasearch
-      - search-insights
-
-  '@algolia/autocomplete-plugin-algolia-insights@1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)(search-insights@2.17.3)':
-    dependencies:
-      '@algolia/autocomplete-shared': 1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)
-      search-insights: 2.17.3
-    transitivePeerDependencies:
-      - '@algolia/client-search'
-      - algoliasearch
-
-  '@algolia/autocomplete-preset-algolia@1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)':
-    dependencies:
-      '@algolia/autocomplete-shared': 1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)
-      '@algolia/client-search': 5.65.0
-      algoliasearch: 5.65.0
-
-  '@algolia/autocomplete-shared@1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)':
-    dependencies:
-      '@algolia/client-search': 5.65.0
-      algoliasearch: 5.65.0
-
-  '@algolia/client-abtesting@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/client-analytics@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/client-common@5.65.0': {}
-
-  '@algolia/client-insights@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/client-personalization@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/client-query-suggestions@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/client-search@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/ingestion@1.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/monitoring@1.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/recommend@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
-
-  '@algolia/requester-browser-xhr@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-
-  '@algolia/requester-fetch@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
-
-  '@algolia/requester-node-http@5.65.0':
-    dependencies:
-      '@algolia/client-common': 5.65.0
 
   '@antfu/install-pkg@2.1.0':
     dependencies:
@@ -9863,30 +9640,9 @@ snapshots:
 
   '@conventional-changelog/template@1.4.1': {}
 
-  '@docsearch/css@3.9.0': {}
+  '@docsearch/css@5.2.0': {}
 
-  '@docsearch/js@3.9.0(@algolia/client-search@5.65.0)(search-insights@2.17.3)':
-    dependencies:
-      '@docsearch/react': 3.9.0(@algolia/client-search@5.65.0)(search-insights@2.17.3)
-      preact: 10.29.8
-    transitivePeerDependencies:
-      - '@algolia/client-search'
-      - '@types/react'
-      - preact-render-to-string
-      - react
-      - react-dom
-      - search-insights
-
-  '@docsearch/react@3.9.0(@algolia/client-search@5.65.0)(search-insights@2.17.3)':
-    dependencies:
-      '@algolia/autocomplete-core': 1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)(search-insights@2.17.3)
-      '@algolia/autocomplete-preset-algolia': 1.17.9(@algolia/client-search@5.65.0)(algoliasearch@5.65.0)
-      '@docsearch/css': 3.9.0
-      algoliasearch: 5.65.0
-    optionalDependencies:
-      search-insights: 2.17.3
-    transitivePeerDependencies:
-      - '@algolia/client-search'
+  '@docsearch/js@5.2.0': {}
 
   '@esbuild/aix-ppc64@0.25.12':
     optional: true
@@ -11900,23 +11656,18 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@vuepress/plugin-docsearch@2.0.0-rc.105(@algolia/client-search@5.65.0)(search-insights@2.17.3)(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))':
+  '@vuepress/plugin-docsearch@2.0.0-rc.142(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))':
     dependencies:
-      '@docsearch/css': 3.9.0
-      '@docsearch/js': 3.9.0(@algolia/client-search@5.65.0)(search-insights@2.17.3)
-      '@docsearch/react': 3.9.0(@algolia/client-search@5.65.0)(search-insights@2.17.3)
-      '@vuepress/helper': 2.0.0-rc.105(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))
-      '@vueuse/core': 13.9.0(vue@3.5.46(typescript@7.0.2))
-      ts-debounce: 4.0.0
+      '@docsearch/css': 5.2.0
+      '@docsearch/js': 5.2.0
+      '@vuepress/helper': 2.0.0-rc.142(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))
+      '@vueuse/core': 15.1.0(vue@3.5.46(typescript@7.0.2))
       vue: 3.5.46(typescript@7.0.2)
       vuepress: 2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2))
     transitivePeerDependencies:
-      - '@algolia/client-search'
-      - '@types/react'
-      - preact-render-to-string
-      - react
-      - react-dom
-      - search-insights
+      - '@vuepress/bundler-rspack'
+      - '@vuepress/bundler-vite'
+      - '@vuepress/bundler-webpack'
       - typescript
 
   '@vuepress/plugin-git@2.0.0-rc.112(typescript@7.0.2)(vuepress@2.0.0-rc.22(@vuepress/bundler-vite@2.0.0-rc.22(@types/node@26.6.11)(jiti@2.7.0)(lightningcss@1.33.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(typescript@7.0.2)(yaml@2.9.1))(@vuepress/bundler-webpack@2.0.0-rc.22(@vue/compiler-sfc@3.5.46)(esbuild@0.14.7)(typescript@7.0.2))(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))':
@@ -12485,23 +12236,6 @@ snapshots:
       fast-uri: 3.1.9
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
-
-  algoliasearch@5.65.0:
-    dependencies:
-      '@algolia/abtesting': 1.31.0
-      '@algolia/client-abtesting': 5.65.0
-      '@algolia/client-analytics': 5.65.0
-      '@algolia/client-common': 5.65.0
-      '@algolia/client-insights': 5.65.0
-      '@algolia/client-personalization': 5.65.0
-      '@algolia/client-query-suggestions': 5.65.0
-      '@algolia/client-search': 5.65.0
-      '@algolia/ingestion': 1.65.0
-      '@algolia/monitoring': 1.65.0
-      '@algolia/recommend': 5.65.0
-      '@algolia/requester-browser-xhr': 5.65.0
-      '@algolia/requester-fetch': 5.65.0
-      '@algolia/requester-node-http': 5.65.0
 
   alien-signals@0.2.2: {}
 
@@ -17198,8 +16932,6 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  preact@10.29.8: {}
-
   prelude-ls@1.2.1: {}
 
   prepend-http@2.0.0: {}
@@ -17728,8 +17460,6 @@ snapshots:
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
       webpack: 5.113.0(esbuild@0.14.7)(lightningcss@1.33.0)(postcss@8.5.34)
-
-  search-insights@2.17.3: {}
 
   section-matter@1.0.0:
     dependencies:
@@ -18353,8 +18083,6 @@ snapshots:
   ts-api-utils@2.5.0(typescript@7.0.2):
     dependencies:
       typescript: 7.0.2
-
-  ts-debounce@4.0.0: {}
 
   tsconfig-vuepress@7.0.0: {}
 

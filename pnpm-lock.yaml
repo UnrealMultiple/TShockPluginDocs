@@ -44,7 +44,7 @@ importers:
         version: 21.3.0
       '@vuepress/core':
         specifier: ^1.9.10
-        version: 1.9.10(@vue/compiler-sfc@3.5.46)(lodash@4.18.1)(prettier@3.10.1)
+        version: 1.9.10(@vue/compiler-sfc@3.5.46)(lodash@4.18.1)(prettier@3.10.2)
       '@vuepress/helper':
         specifier: 2.0.0-rc.142
         version: 2.0.0-rc.142(c6d7b1a8d0fcb0e3df0125db36cb554b)
@@ -95,7 +95,7 @@ importers:
         version: 12.25.1
       prettier:
         specifier: ^3.10.1
-        version: 3.10.1
+        version: 3.10.2
       prettier-config-vuepress:
         specifier: ^7.1.0
         version: 7.1.0
@@ -4886,7 +4886,7 @@ packages:
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@5.0.0:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
@@ -7113,8 +7113,8 @@ packages:
     engines: {node: '>=10.13.0'}
     hasBin: true
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -8443,7 +8443,7 @@ packages:
 
   uuid@3.4.0:
     resolution: {integrity: sha512-HjSDRw6gZE5JMggctHBcjVak08+KEVhSIiDzFnT9S9aegmp85S/bReBVTb4QTFaRNptJ9kuYaNhnbNEOkbKb/A==}
-    deprecated: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@8.3.2:
@@ -11568,7 +11568,7 @@ snapshots:
       - vite
       - webpack
 
-  '@vuepress/core@1.9.10(@vue/compiler-sfc@3.5.46)(lodash@4.18.1)(prettier@3.10.1)':
+  '@vuepress/core@1.9.10(@vue/compiler-sfc@3.5.46)(lodash@4.18.1)(prettier@3.10.2)':
     dependencies:
       '@babel/core': 7.29.16
       '@vue/babel-preset-app': 4.5.19(@babel/core@7.29.16)(core-js@3.51.0)(vue@2.7.16)
@@ -11600,7 +11600,7 @@ snapshots:
       toml: 3.0.0
       url-loader: 1.1.2(webpack@4.47.0)
       vue: 2.7.16
-      vue-loader: 15.11.1(@vue/compiler-sfc@3.5.46)(cache-loader@3.0.1(webpack@4.47.0))(css-loader@2.1.1(webpack@5.113.0(esbuild@0.14.7)(lightningcss@1.33.0)(postcss@8.5.34)))(lodash@4.18.1)(prettier@3.10.1)(vue-template-compiler@2.7.16)(webpack@4.47.0)
+      vue-loader: 15.11.1(@vue/compiler-sfc@3.5.46)(cache-loader@3.0.1(webpack@4.47.0))(css-loader@2.1.1(webpack@5.113.0(esbuild@0.14.7)(lightningcss@1.33.0)(postcss@8.5.34)))(lodash@4.18.1)(prettier@3.10.2)(vue-template-compiler@2.7.16)(webpack@4.47.0)
       vue-router: 3.6.5(vue@2.7.16)
       vue-server-renderer: 2.7.16
       vue-template-compiler: 2.7.16
@@ -17176,7 +17176,7 @@ snapshots:
   prettier@2.8.8:
     optional: true
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   pretty-error@2.1.2:
     dependencies:
@@ -18766,7 +18766,7 @@ snapshots:
 
   vue-hot-reload-api@2.3.4: {}
 
-  vue-loader@15.11.1(@vue/compiler-sfc@3.5.46)(cache-loader@3.0.1(webpack@4.47.0))(css-loader@2.1.1(webpack@5.113.0(esbuild@0.14.7)(lightningcss@1.33.0)(postcss@8.5.34)))(lodash@4.18.1)(prettier@3.10.1)(vue-template-compiler@2.7.16)(webpack@4.47.0):
+  vue-loader@15.11.1(@vue/compiler-sfc@3.5.46)(cache-loader@3.0.1(webpack@4.47.0))(css-loader@2.1.1(webpack@5.113.0(esbuild@0.14.7)(lightningcss@1.33.0)(postcss@8.5.34)))(lodash@4.18.1)(prettier@3.10.2)(vue-template-compiler@2.7.16)(webpack@4.47.0):
     dependencies:
       '@vue/component-compiler-utils': 3.3.0(lodash@4.18.1)
       css-loader: 2.1.1(webpack@4.47.0)
@@ -18778,7 +18778,7 @@ snapshots:
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.46
       cache-loader: 3.0.1(webpack@4.47.0)
-      prettier: 3.10.1
+      prettier: 3.10.2
       vue-template-compiler: 2.7.16
     transitivePeerDependencies:
       - arc-templates

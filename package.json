@@ -44,7 +44,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@vuepress/core": "^1.9.10",
-    "@vuepress/helper": "2.0.0-rc.142",
+    "@vuepress/helper": "2.0.0-rc.143",
     "@vuepress/plugin-copy-code": "2.0.0-rc.142",
     "@vuepress/plugin-icon": "2.0.0-rc.142",
     "@vuepress/plugin-markdown-ext": "2.0.0-rc.142",
